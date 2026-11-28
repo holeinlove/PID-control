@@ -1,0 +1,163 @@
+{
+  "date": "2026-11-28",
+  "timezone": "Asia/Taipei",
+  "os": "win32",
+  "browser": "157.0.8103.80",
+  "errors": [],
+  "results": [
+    {
+      "id": "V2-01",
+      "name": "defaults and first screen",
+      "status": "PASS",
+      "value": {
+        "p": {
+          "kp": 6,
+          "ki": 12,
+          "kd": 1,
+          "V": 1
+        },
+        "phase": "idle",
+        "theta": 0.10471975511965977,
+        "rate": 1,
+        "advanced": false,
+        "bottom": 758.375
+      }
+    },
+    {
+      "id": "V2-03,V2-04,V2-08",
+      "name": "natural trajectories; accelerated fixed physics steps",
+      "status": "PASS",
+      "value": {
+        "zero": {
+          "phase": "failed",
+          "t": 0.9666666666666645
+        },
+        "near": {
+          "first": 2.770833333333366,
+          "t": 29.999999999998618,
+          "stable": true,
+          "restarts": 0
+        },
+        "down": {
+          "first": 5.237500000000023,
+          "t": 29.999999999998618,
+          "stable": true,
+          "restarts": 0
+        }
+      }
+    },
+    {
+      "id": "V2-05,V2-06",
+      "name": "lifecycle, individual gains, guide preservation",
+      "status": "PASS",
+      "value": {
+        "trajectories": [
+          -0.0043100322041968115,
+          -0.006639283395543474,
+          -0.012045026579003979
+        ]
+      }
+    },
+    {
+      "id": "V2-10,V2-11",
+      "name": "actual output bars and rate invariant states",
+      "status": "FAIL",
+      "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 0.20043553526361524\n- 0.2\n     ^\n"
+    },
+    {
+      "id": "V2-12",
+      "name": "invalid values, focus, keyboard, pointer cancellation and blur",
+      "status": "PASS",
+      "value": {
+        "phase": "pid"
+      }
+    },
+    {
+      "id": "V2-07,V2-09,V2-13",
+      "name": "manual magnitudes, stable nondefault, boundary snapshot fixtures",
+      "status": "PASS",
+      "value": {
+        "values": [
+          0,
+          1,
+          3
+        ],
+        "sides": [
+          0.10471975511965977,
+          0.10471975511965977
+        ],
+        "fixture": "Boundary state placed near edge only for testing"
+      }
+    },
+    {
+      "id": "V2-15",
+      "name": "collapsed sampling and formulas",
+      "status": "PASS",
+      "value": {
+        "samples": 360
+      }
+    },
+    {
+      "id": "V2-14",
+      "name": "responsive layouts and guide controls",
+      "status": "PASS",
+      "value": [
+        {
+          "width": 320,
+          "scroll": 320,
+          "startBottom": 1671.859375
+        },
+        {
+          "width": 768,
+          "scroll": 768,
+          "startBottom": 1540.734375
+        },
+        {
+          "width": 1280,
+          "scroll": 1280,
+          "startBottom": 758.375
+        },
+        {
+          "width": 1440,
+          "scroll": 1440,
+          "startBottom": 758.375
+        }
+      ]
+    },
+    {
+      "id": "V2-11",
+      "name": "real wall clock playback rates",
+      "status": "PASS",
+      "value": [
+        {
+          "rate": 0.25,
+          "wall": 2.014,
+          "simulation": 0.49166666666666614
+        },
+        {
+          "rate": 0.5,
+          "wall": 2.006,
+          "simulation": 0.9833333333333311
+        },
+        {
+          "rate": 1,
+          "wall": 2.001,
+          "simulation": 1.966666666666661
+        }
+      ]
+    },
+    {
+      "id": "V2-16,V2-17",
+      "name": "actual standalone download and isolated offline execution",
+      "status": "PASS",
+      "value": {
+        "opened": [
+          "index.html",
+          "PID control Cart-Pole.html",
+          "download.html"
+        ],
+        "downloadBytes": 49013
+      }
+    }
+  ]
+}

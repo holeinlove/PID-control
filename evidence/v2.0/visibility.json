@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-28",
+  "id": "V2-12",
+  "browser": "157.0.8103.80",
+  "method": "Actual background tab with noDefaults CDP connection; no visibility property mocking",
+  "before": {
+    "hidden": true,
+    "t": 0.029166666666666664,
+    "left": false,
+    "right": false,
+    "raf": 1
+  },
+  "during": {
+    "hidden": true,
+    "t": 0.029166666666666664,
+    "left": false,
+    "right": false
+  },
+  "after": {
+    "hidden": false,
+    "t": 0.15416666666666673,
+    "left": false,
+    "right": false,
+    "raf": 1
+  },
+  "status": "PASS"
+}

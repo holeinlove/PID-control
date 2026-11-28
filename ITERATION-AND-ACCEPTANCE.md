@@ -133,3 +133,77 @@
 - Chrome 155.0.8059.40 隔離目錄禁網測試通過；三個 HTML 單独開啟操作，應用下載後可運行，對話搜尋、圖片及內嵌應用可操作，320px 無溢出。JavaScript 錯誤 0、HTTP 請求 0，見 evidence/portability-tests.json。
 - 此為同一電腦隔離測試，不宣稱在第二台實體電腦實測。物理與主要 UI script 正規化換行後與既有版本完全一致。
 - 發布後結果見 evidence/portable-online.json；未驗證前不宣稱上線。
+
+
+## v2.0 本機實作與驗收（2026-11-28，Asia/Taipei）
+
+本章為新測試，前方歷史不代表本版通過。基準 main commit：59526df1f0169b3877e5640f04d82725ee76e642；本機分支 v2-single-page。測試對象以 evidence/v2.0/source.json 的 SHA-256 固定；測試時為未提交工作樹。Windows、Node v24.22.3、Chrome 157.0.8103.80，桌機 1280×800／1440×900，窄螢幕 320×800／768×900。沒有實體手機或真人教學研究。
+
+先在隔離 baseline clone 重跑原數值、瀏覽器及離線測試，結果保存在 baseline.json；其中舊腳本硬編碼日期不代表本次日期。新物理 script 正規化 LF 的 SHA-256 與 baseline 完全一致，沒有替換控制模型或直接扶正。
+
+真實迭代：初版視覺審閱後加寬修正數值欄；教學範例在模擬區已捲出畫面時返回實驗區。第一次新瀏覽器測試飽和案例失敗，原因是測試只改 lab.p、未同步輸入欄位，start 驗證讀回舊值；修正測試設置 syncFields()，沒有更動物理。失敗報告 browser-first-run.json 保留，重跑全部通過。UNC Node 套件搜尋問題透過測試目錄 package.json 邊界處理，不是應用依賴。
+
+### 本機驗收矩陣
+
+| ID | 狀態 | 真實結果／範圍 |
+|---|---|---|
+| V2-01 | PASS | 預設與桌機首屏 |
+| V2-02 | PASS | 圖文與步驟內容審閱；真人理解／學習時間未測 |
+| V2-03 | PASS | 無 PID 自然倒下 0.967 模擬秒 |
+| V2-04 | PASS | near 推薦值 30 模擬秒；首次平衡 2.771 秒 |
+| V2-05 | PASS | 三項獨立變更軌跡不同 |
+| V2-06 | PASS | 開始、重新開始、推薦值、重置生命週期 |
+| V2-07 | PASS | V=0/1/3；方向／放開／同按，數值回歸 |
+| V2-08 | PASS | down 30 模擬秒；首次平衡 5.238 秒 |
+| V2-09 | PASS | 非預設平衡、診斷優先序與完整觀察窗 |
+| V2-10 | PASS | 實際輸出、共用刻度、飽和候選積分 |
+| V2-11 | PASS | 三倍率相同步數完全相同；各 2 秒牆鐘對照 |
+| V2-12 | PASS | 非法值／焦點／取消事件／失焦；實際背景分頁凍結 |
+| V2-13 | PASS | 左右邊界注入測試快照；非預錄模擬 |
+| V2-14 | PASS | 320/768/1280/1440 截圖、滑桿與範例；瀏覽器模擬非實體手機 |
+| V2-15 | PASS | 收合仍取樣，展開波形公式 |
+| V2-16 | PASS | 兩主檔隔離離線開啟與操作，內容一致 |
+| V2-17 | PASS | 實際 HTML 下載重開；ZIP 與對話另見 portable.json |
+| V2-18 | PASS | 真實牆鐘 310.553 秒；手動重跑 2 次；最大樣本 360 |
+| V2-19 | NOT RUN | 待新核准後發布、線上操作與雜湊驗證 |
+| V2-20 | PARTIAL | 本機文件齊備；公開新版連結及正式截圖待測 |
+
+### 可重現命令與證據
+
+在專案根目錄執行，PID_PLAYWRIGHT 指向已安裝的 Playwright 模組（測試工具，不是網站依賴）：
+
+```powershell
+node tests/numerical.cjs
+node tests/browser-v2.cjs
+node tests/visibility-v2.cjs
+node tests/endurance-v2.cjs
+node tests/portable-v2.cjs
+```
+
+結構化結果位於 evidence/v2.0：numerical-regression.json、browser.json、visibility.json、endurance.json、portable.json。邊界與診斷分支使用明確標示的測試 fixture；30 秒物理案例使用固定步數快轉，並非牆鐘 30 秒。耐久測試獨立使用超過 310 秒真實等待。取消事件為合成事件檢查，實際 Chrome 背景分頁測試未覆寫 visibility 屬性。
+
+截圖 home-desktop.png、mobile.png、layout-768.png、layout-1280.png、layout-1440.png、no-pid-failed.png、pid-balanced.png、advanced-waveforms.png、endurance.png 均為本機真實瀏覽器截圖；ui-reference.svg 是概念圖。
+
+### 舊驗收遷移對照
+
+| 舊 ID | v2 對應／處理 |
+|---|---|
+| A01、A02、A04、A26 | V2-01、06、14：覆蓋舊全零下垂／一鍵平衡標籤，採新 near 與開始鈕 |
+| A03 | V2-06：保留參數重跑與確定性 |
+| A05、A06 | V2-04、08：兩起始姿態 30 秒 |
+| A07、A08、A09 | V2-07、12：手動、V0、強干擾 |
+| A10、A11 | V2-13：雙邊界、快照與清除 |
+| A12、A13、A14、A15 | V2-03、09：失敗／平衡／診斷 |
+| A16 | V2-12：非法輸入 |
+| A17、A18 | V2-10、15：真實波形／輸出與保留資料 |
+| A19、A20 | V2-12、14：背景與窄螢幕 |
+| A21、A22 | V2-16、19：本機獨立 HTML 已測；公開新版待測 |
+| A23 | V2-18：真實五分鐘及有界資料 |
+| A24、A25 | V2-02、20：文件與教學審閱；部署部分待核准 |
+| A27、A28、A29 | V2-16、17、19：下載、離線包與公開檔案；線上新版待測 |
+
+原 browser.cjs／visibility.cjs／endurance.cjs／portability.cjs 保留為歷史，不再使用已失效 selector 判定新版失敗；新版同類腳本如上述。numerical.cjs 保留原斷言，僅調整新報告路徑／日期。未刪除歷史證據。
+
+### 發布狀態
+
+本機完成／發布待完成。v2.0 沒有 push、沒有遠端寫入、沒有觸發 Pages。現有 Pages 是 main 根目錄；核准後 push 會自動發布。新版本須重新核准，歷史的「好，幫我發布」不是本版授權。作業文字 SUBMISSION-v2.0.md 保留身分及正式截圖欄位，沒有代為提交課程。

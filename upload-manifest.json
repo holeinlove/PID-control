@@ -1,80 +1,37 @@
 {
-  "preparedAt": "2026-10-13T15:48:19.314832+08:00",
+  "preparedAt": "2026-11-28",
   "repository": "https://github.com/holeinlove/PID-control.git",
   "targetBranch": "main",
-  "authorization": "APPROVED by user: 好，幫我發布",
-  "changes": "Initial 36-path upload to an empty main branch, followed by updates to existing approval/deployment/test records only.",
+  "localBranch": "v2-single-page",
+  "baselineCommit": "59526df1f0169b3877e5640f04d82725ee76e642",
+  "authorization": "APPROVED 2026-11-28: user explicitly requested upload of formal v2.0, Pages publication, online acceptance and screenshot records",
+  "historicalAuthorization": "APPROVED by user: 好，幫我發布",
+  "changes": "v2.0 single-page teaching UI; unchanged physics; portable bundle, documentation and local evidence. Preserve all historical files.",
   "pagesScope": {
     "currentHasPages": true,
-    "requestEnable": true,
+    "requestEnable": false,
     "sourceBranch": "main",
     "sourcePath": "/",
-    "effect": "Enable first GitHub Pages publication; subsequent pushes to this source trigger automatic rebuild",
-    "workflowFilesAdded": false,
-    "hasPagesBeforeApproval": false
+    "effect": "Push to main automatically triggers existing Pages publication",
+    "workflowFilesAdded": false
   },
   "manifestFile": "upload-manifest.json",
-  "note": "This manifest is included in the approved 36-path remote scope. Its own hash is intentionally omitted. Raw disturbance frames and two online screenshots are local-only evidence.",
+  "note": "All deliverable files listed, including unchanged historical evidence. Own hash omitted. Online evidence follow-up requires approval scope.",
   "files": [
     {
-      "path": "PID control Cart-Pole.html",
-      "bytes": 38599,
-      "sha256": "251b5596c2ec9cc678de38a12d476fa78572314d301c24148c22eaef42fdf52c"
+      "path": ".gitattributes",
+      "bytes": 141,
+      "sha256": "27de07078eee57b8f5b8e138e54853dd741424cc6be121b11680671a0197e917"
     },
     {
-      "path": "index.html",
-      "bytes": 38599,
-      "sha256": "251b5596c2ec9cc678de38a12d476fa78572314d301c24148c22eaef42fdf52c"
+      "path": "archive/v1.2/PID-control-Cart-Pole-spec.md",
+      "bytes": 25243,
+      "sha256": "f5cd40702814212c5a2d403c22d2020c9bfe83e2e8bdc0a3b4e0831f06b67605"
     },
     {
-      "path": "PID-control-Cart-Pole-spec.md",
-      "bytes": 21929,
-      "sha256": "ecbe78c1bca09f02d8576bbe20bebff8f4257ace106a3536e685b07033a73dab"
-    },
-    {
-      "path": "ui-reference.svg",
-      "bytes": 6192,
-      "sha256": "a2e4be0b1c845280e11e2a49fff8fff4e814a14c6d0fc8115569f36161ded13c"
-    },
-    {
-      "path": "ITERATION-AND-ACCEPTANCE.md",
-      "bytes": 15206,
-      "sha256": "800c2d8fd286edf160c57e79bbe97e5bef1de5f69d8b2e9a53d1b1830205c6e3"
-    },
-    {
-      "path": "tests/browser.cjs",
-      "bytes": 14105,
-      "sha256": "f023ad74bb016aaf6365d371d911b1194292ed2880a40706a46c5ff5ec5f4fef"
-    },
-    {
-      "path": "tests/endurance.cjs",
-      "bytes": 1902,
-      "sha256": "574bbe5e402d97da72f361d32f6024193ace545162902e18a6b0edd437350593"
-    },
-    {
-      "path": "tests/make-evidence.py",
-      "bytes": 992,
-      "sha256": "6208a7bb2182330eb18f8e46a7a2abaa4782178af98751859eb8356ff1001e64"
-    },
-    {
-      "path": "tests/numerical.cjs",
-      "bytes": 7993,
-      "sha256": "dd3cb1cbb66ba4f34e4f470fa6d3ce6cb2b18ffaf2e10da8081804b365d12977"
-    },
-    {
-      "path": "tests/package-review.py",
-      "bytes": 2822,
-      "sha256": "9727470c02e1e6fd6f9a424eb0a3ea79faa0c9b2182becad0c14d8b2ffaa3243"
-    },
-    {
-      "path": "tests/README.md",
-      "bytes": 2344,
-      "sha256": "0a6843523d46962c96618742d09538be2ca8a1edf7262a06dd153a9d3f9e867c"
-    },
-    {
-      "path": "tests/visibility.cjs",
-      "bytes": 2570,
-      "sha256": "f987ce0071a5f3875735768680ba97e8961be559457d49f84dbbbc239e738b74"
+      "path": "downloads.html",
+      "bytes": 2107,
+      "sha256": "c1ebaff555d796c2fb79c7027ea7449f7cd9cb8eb6fb02056f86c0a2cd54f680"
     },
     {
       "path": "evidence/balanced-down-30s.png",
@@ -174,12 +131,127 @@
     {
       "path": "evidence/numerical-tests.json",
       "bytes": 12867,
-      "sha256": "92722a69f4cf45bc90de3d5d97673fb1825f43e1e6fdef408d78fbc873a2f8db"
+      "sha256": "e9d69eebdb599edd2fc9a1fcbd0e908b7ba7bde0028aa581f7f04ee2bc572154"
+    },
+    {
+      "path": "evidence/portability-tests.json",
+      "bytes": 683,
+      "sha256": "6dbb3aece0168148a60eb23b62855d2f0ed6a3d34bea4d85f9676d329b4f12f1"
+    },
+    {
+      "path": "evidence/portable-browser-online.json",
+      "bytes": 223,
+      "sha256": "dd3a7387de145dbf285634ecec0428489f9b6215f7d6ef767803838d509cb8c7"
+    },
+    {
+      "path": "evidence/portable-manifest.json",
+      "bytes": 1022,
+      "sha256": "31d540560141e3714cc14c479c712f78b30d417717190003c76380e8b9f6a8e4"
+    },
+    {
+      "path": "evidence/portable-online.json",
+      "bytes": 1078,
+      "sha256": "6f2743178a9408d8703cbc447874245ffe64a340d6a643a04b7d3807ca65db7f"
     },
     {
       "path": "evidence/repository-before-upload.json",
       "bytes": 291,
       "sha256": "9da616494d173285f1443e5c34848d3dc5d0ba38bf1062458023fd9fcb84117e"
+    },
+    {
+      "path": "evidence/v2.0/advanced-waveforms.png",
+      "bytes": 409226,
+      "sha256": "76afa5c725367c59af819662ccfe904bfb698003826f3f484e66571b4cd0a6da"
+    },
+    {
+      "path": "evidence/v2.0/baseline.json",
+      "bytes": 36116,
+      "sha256": "321448119bd6a73a6cf01b460581de62b15cc06c9dadae70e46a0d05d009167d"
+    },
+    {
+      "path": "evidence/v2.0/browser-first-run.json",
+      "bytes": 3683,
+      "sha256": "b13669f6fb0f428522c2843e98f3f63369bd576d88a2dc87f62d5c4f6f86d588"
+    },
+    {
+      "path": "evidence/v2.0/browser.json",
+      "bytes": 3904,
+      "sha256": "25deff5e9a5c248d4ee785caac9f6b8b336b510377e60ec457062baebd6804a8"
+    },
+    {
+      "path": "evidence/v2.0/endurance.json",
+      "bytes": 5554,
+      "sha256": "ba9b4b756f8b4947d104855ad94523f84b52bab07fc0fdeca4eb263ac28ebcf8"
+    },
+    {
+      "path": "evidence/v2.0/endurance.png",
+      "bytes": 260994,
+      "sha256": "85cbd9defda30f8702b1bc9dc855439f31e588905a6b346b1f22cc7e41e12284"
+    },
+    {
+      "path": "evidence/v2.0/first-layout.png",
+      "bytes": 208892,
+      "sha256": "f73681021d7951ff1df364aa055404273b8172cd0a1d590cdf10b3a390b0c845"
+    },
+    {
+      "path": "evidence/v2.0/home-desktop.png",
+      "bytes": 208895,
+      "sha256": "526d971bcd4ca48e73e7a8d2a5df5d373b05f77e5c518fac3dd04beeef93e896"
+    },
+    {
+      "path": "evidence/v2.0/layout-1280.png",
+      "bytes": 208554,
+      "sha256": "139f30c439a2a8a022a85ab12b3e0ae7335bddfb58fea2ce237654fd1fde9b7a"
+    },
+    {
+      "path": "evidence/v2.0/layout-1440.png",
+      "bytes": 212102,
+      "sha256": "204fe0330cdce477c5c072147d96fe623607befd96866a929fea15bff9406380"
+    },
+    {
+      "path": "evidence/v2.0/layout-768.png",
+      "bytes": 207965,
+      "sha256": "7e4f8692ac126b3b30d25a82739b069e9798ea5aa9a6fb9eb27dfc9c42105ae9"
+    },
+    {
+      "path": "evidence/v2.0/mobile.png",
+      "bytes": 192679,
+      "sha256": "d14cf21c3e3440ce1280fe2e887f2fb303168ee5f94fa4312db195d56eccb0bc"
+    },
+    {
+      "path": "evidence/v2.0/no-pid-failed.png",
+      "bytes": 215195,
+      "sha256": "b13f4dd01be0027ccff3e532cabab7c9cf3ffe0de025f678e6a10611205fd2fd"
+    },
+    {
+      "path": "evidence/v2.0/numerical-console.txt",
+      "bytes": 12932,
+      "sha256": "5408dff804108d4702458d5871bdd80b73872f7b4197cebb34ed8c45e6ee273b"
+    },
+    {
+      "path": "evidence/v2.0/numerical-regression.json",
+      "bytes": 12931,
+      "sha256": "6c29db996f539ff111f6201c3968b282ce99cfbf28d07e8aa1d4ea6c1c2caebb"
+    },
+    {
+      "path": "evidence/v2.0/pid-balanced.png",
+      "bytes": 409689,
+      "sha256": "c6948ce1ea2a5be8fe36bd28979dd26005ed6c1bcecdb3f90b0bb8c2280e09fd"
+    },
+    {
+      "path": "evidence/v2.0/portable.json",
+      "bytes": 401,
+      "sha256": "78a60bc8490cc81dcdd7923f674399287eebc5094b3d088069a6f599d93498dd"
+    },
+    {
+      "path": "evidence/v2.0/source.json",
+      "bytes": 380,
+      "sha256": "eea5570255bb9ad6d810c5b64a0759c22fbbaa5c412e65c13a5620d6c653d0b9"
+    },
+    {
+      "path": "evidence/v2.0/visibility.json",
+      "bytes": 544,
+      "sha256": "4aec7d70259b7e67737f527d5a00c303923c7ccf84c85b76ddfceae1ac175bdc"
     },
     {
       "path": "evidence/visibility-tests.json",
@@ -190,20 +262,116 @@
       "path": "evidence/zero-gains-failure.png",
       "bytes": 281571,
       "sha256": "95c7768ebeb53e138e4655f280110384c561ab7d06f65bb3b0409b4e27825ecc"
-    }
-  ],
-  "approvalRecordedAt": "2026-10-13T15:56:58.314+08:00",
-  "approvalScope": "The listed 36 files to main, enable GitHub Pages from main root, then online acceptance and delivery records.",
-  "deployment": {
-    "status": "BUILT",
-    "applicationCommit": "3878a3208001945f08af935d48281f593db097d6",
-    "source": {
-      "branch": "main",
-      "path": "/"
     },
-    "rootUrl": "https://holeinlove.github.io/PID-control/",
-    "namedUrl": "https://holeinlove.github.io/PID-control/PID%20control%20Cart-Pole.html",
-    "onlineAcceptance": "PASS",
-    "testedAt": "2026-10-13T16:01:34.025+08:00"
-  }
+    {
+      "path": "index.html",
+      "bytes": 48423,
+      "sha256": "c4ff7f119c89145adf521be00f707d133f12ae60ca9952041748a315411524ee"
+    },
+    {
+      "path": "ITERATION-AND-ACCEPTANCE.md",
+      "bytes": 21702,
+      "sha256": "0ec7ff39e089e42ecd3573479b6dbc6fc648956c3dbb69bdd919a3d5b6de9ea2"
+    },
+    {
+      "path": "PID control Cart-Pole.html",
+      "bytes": 48423,
+      "sha256": "c4ff7f119c89145adf521be00f707d133f12ae60ca9952041748a315411524ee"
+    },
+    {
+      "path": "PID-control-Cart-Pole-spec.md",
+      "bytes": 37234,
+      "sha256": "d45f121d892e1e914191bb276ee122696e29a04968685eafd06cb7e1173577f8"
+    },
+    {
+      "path": "PID-control-conversation.html",
+      "bytes": 394959,
+      "sha256": "9cb9733851e230641f8ac38260e1d2fb05653f249064f02f0ded5c510b77c8b9"
+    },
+    {
+      "path": "PID-control-portable.zip",
+      "bytes": 313845,
+      "sha256": "1422de6516a1a8177bbee8dd7b1efe39ddac535486f30c0666d7710c85e1d654"
+    },
+    {
+      "path": "PORTABLE-README.md",
+      "bytes": 932,
+      "sha256": "83003050ce49f3220f02f54f440f0b33d5770c427605a34dbe75d045537a3d58"
+    },
+    {
+      "path": "SUBMISSION-v2.0.md",
+      "bytes": 2446,
+      "sha256": "34815e4aeffe618c3fb3d1ca497b72458c32fac40c2e556f10d4f3e3f464c75a"
+    },
+    {
+      "path": "tests/browser-v2.cjs",
+      "bytes": 8906,
+      "sha256": "8073d0203a919b0de15f0679ee45dd7ddb1ebec6ebebca7906e9c73d6c70ec3a"
+    },
+    {
+      "path": "tests/browser.cjs",
+      "bytes": 14105,
+      "sha256": "f023ad74bb016aaf6365d371d911b1194292ed2880a40706a46c5ff5ec5f4fef"
+    },
+    {
+      "path": "tests/endurance-v2.cjs",
+      "bytes": 1775,
+      "sha256": "1e304ac448d77c6f564fad21ac581eeef283a766338da7cf5afbf9d54968d179"
+    },
+    {
+      "path": "tests/endurance.cjs",
+      "bytes": 1902,
+      "sha256": "574bbe5e402d97da72f361d32f6024193ace545162902e18a6b0edd437350593"
+    },
+    {
+      "path": "tests/make-evidence.py",
+      "bytes": 992,
+      "sha256": "6208a7bb2182330eb18f8e46a7a2abaa4782178af98751859eb8356ff1001e64"
+    },
+    {
+      "path": "tests/numerical.cjs",
+      "bytes": 8113,
+      "sha256": "cdb45257a142a1c1f3eec7c91f94d22d175b0b2cfb187b259b06143c71c3b992"
+    },
+    {
+      "path": "tests/package-review.py",
+      "bytes": 2822,
+      "sha256": "9727470c02e1e6fd6f9a424eb0a3ea79faa0c9b2182becad0c14d8b2ffaa3243"
+    },
+    {
+      "path": "tests/package.json",
+      "bytes": 151,
+      "sha256": "6b47290e3d01d188a6ba1dfedd4ff7c92a4d77aaaa4bac214fe92b388cb0c27a"
+    },
+    {
+      "path": "tests/portability.cjs",
+      "bytes": 3336,
+      "sha256": "52655786ceea5a1da965eae065bba4ecc40125553fe5b211d0041add6453413b"
+    },
+    {
+      "path": "tests/portable-v2.cjs",
+      "bytes": 1911,
+      "sha256": "55ccc1aceb1a9b776cd69b8f3d0ce91d055072566d34c8fc0a81962d960ac58a"
+    },
+    {
+      "path": "tests/README.md",
+      "bytes": 2344,
+      "sha256": "0a6843523d46962c96618742d09538be2ca8a1edf7262a06dd153a9d3f9e867c"
+    },
+    {
+      "path": "tests/visibility-v2.cjs",
+      "bytes": 2559,
+      "sha256": "8dd25c9869f36b7f8c4b6dade44a1dc175b79e7a61982f2515bac75178dac703"
+    },
+    {
+      "path": "tests/visibility.cjs",
+      "bytes": 2570,
+      "sha256": "f987ce0071a5f3875735768680ba97e8961be559457d49f84dbbbc239e738b74"
+    },
+    {
+      "path": "ui-reference.svg",
+      "bytes": 1242,
+      "sha256": "fa3d91268cbbdf054c5e975032b0cdd78f1c871f8dba9c7a31a4af5e8def952a"
+    }
+  ]
 }

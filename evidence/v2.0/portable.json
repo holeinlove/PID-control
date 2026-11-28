@@ -1,0 +1,15 @@
+{
+  "id": "V2-17",
+  "status": "PASS",
+  "date": "2026-11-28",
+  "timezone": "Asia/Taipei",
+  "browser": "157.0.8103.80",
+  "method": "Real local HTTP ZIP download, extraction, offline opening",
+  "opened": [
+    "index.html",
+    "PID control Cart-Pole.html",
+    "PID-control-conversation.html"
+  ],
+  "errors": [],
+  "zipSha256": "1422de6516a1a8177bbee8dd7b1efe39ddac535486f30c0666d7710c85e1d654"
+}
