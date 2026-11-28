@@ -207,3 +207,14 @@ node tests/portable-v2.cjs
 ### 發布狀態
 
 本機完成／發布待完成。v2.0 沒有 push、沒有遠端寫入、沒有觸發 Pages。現有 Pages 是 main 根目錄；核准後 push 會自動發布。新版本須重新核准，歷史的「好，幫我發布」不是本版授權。作業文字 SUBMISSION-v2.0.md 保留身分及正式截圖欄位，沒有代為提交課程。
+
+
+### v2.0 已核准發布與線上驗收（2026-11-28）
+
+本節更新前節當時的待發布狀態。使用者明確核准正式版上傳、Pages 發布、線上驗收及截圖紀錄。正式程式 commit：fc2928044e12ea39d8dab5fc4a96f34710967540。Pages main / 建置成功；沒有修改 Pages 設定或 force push。
+
+V2-19 PASS：根網址、index、具名 HTML、下載中心、對話與 ZIP 均 HTTP 200，逐一 SHA-256 與本機一致。正式網站推薦 PID 真實運行 30 秒牆鐘後仍平衡，無重跑、無 JS 錯誤；實際模擬時間 29.941666666665288 秒。1440×900 首頁與平衡截圖、320×800 窄螢幕截圖保存於 evidence/v2.0/online-*.png。
+
+V2-20：文件與作業文字補上正式網址及真實截圖；身分欄位仍由使用者填寫，未代交課程。首次提交因新 clone 沒有 Git 作者設定而失敗，沿用既有 Codex 提交身分、僅該命令指定後成功。此工具問題未改動應用。
+
+已發布網址：https://holeinlove.github.io/PID-control/。線上驗證命令 node tests/online-v2.cjs；結果見 online.json 與 deployment.json。補交證據與同步 ZIP 會再次觸發 Pages，最後確認建置 commit 及公開內容一致。

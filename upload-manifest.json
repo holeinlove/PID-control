@@ -179,6 +179,11 @@
       "sha256": "25deff5e9a5c248d4ee785caac9f6b8b336b510377e60ec457062baebd6804a8"
     },
     {
+      "path": "evidence/v2.0/deployment.json",
+      "bytes": 2904,
+      "sha256": "3686117c699d8ae4068efe7968b9b90ae9b6a8c26b6b5e95d3a8565c76ba0fde"
+    },
+    {
       "path": "evidence/v2.0/endurance.json",
       "bytes": 5554,
       "sha256": "ba9b4b756f8b4947d104855ad94523f84b52bab07fc0fdeca4eb263ac28ebcf8"
@@ -234,6 +239,26 @@
       "sha256": "6c29db996f539ff111f6201c3968b282ce99cfbf28d07e8aa1d4ea6c1c2caebb"
     },
     {
+      "path": "evidence/v2.0/online-balanced.png",
+      "bytes": 213799,
+      "sha256": "ab64daf76b15c422f17f2f527139070da23bf2fd9d361d9ba6103dfd4281a8c0"
+    },
+    {
+      "path": "evidence/v2.0/online-home.png",
+      "bytes": 212441,
+      "sha256": "994e2c3c364c5d7cc2bd4dae284eab92868491a1d5999d2f9b99881f6ab78aec"
+    },
+    {
+      "path": "evidence/v2.0/online-mobile.png",
+      "bytes": 192679,
+      "sha256": "d14cf21c3e3440ce1280fe2e887f2fb303168ee5f94fa4312db195d56eccb0bc"
+    },
+    {
+      "path": "evidence/v2.0/online.json",
+      "bytes": 2056,
+      "sha256": "516465978ea39bbfd5abf18ebc92d5a366f1bbd412fa9723eed15bf99daf93ee"
+    },
+    {
       "path": "evidence/v2.0/pid-balanced.png",
       "bytes": 409689,
       "sha256": "c6948ce1ea2a5be8fe36bd28979dd26005ed6c1bcecdb3f90b0bb8c2280e09fd"
@@ -270,8 +295,8 @@
     },
     {
       "path": "ITERATION-AND-ACCEPTANCE.md",
-      "bytes": 21702,
-      "sha256": "0ec7ff39e089e42ecd3573479b6dbc6fc648956c3dbb69bdd919a3d5b6de9ea2"
+      "bytes": 22927,
+      "sha256": "e5941ee01355df3175c69e6330b95c98ef822ba21e3f33d1d2809ee994efd94b"
     },
     {
       "path": "PID control Cart-Pole.html",
@@ -285,23 +310,23 @@
     },
     {
       "path": "PID-control-conversation.html",
-      "bytes": 394959,
-      "sha256": "9cb9733851e230641f8ac38260e1d2fb05653f249064f02f0ded5c510b77c8b9"
+      "bytes": 395361,
+      "sha256": "03f0cf7f81844b9ce51f00676e52ee55bec40af825a79caa0e9321c106734b1c"
     },
     {
       "path": "PID-control-portable.zip",
-      "bytes": 313845,
-      "sha256": "1422de6516a1a8177bbee8dd7b1efe39ddac535486f30c0666d7710c85e1d654"
+      "bytes": 314600,
+      "sha256": "ab0a02b2f994830b275ffcecb3a08c0ce2a7ac792cd40c26cb9457c02d8bf1c8"
     },
     {
       "path": "PORTABLE-README.md",
-      "bytes": 932,
-      "sha256": "83003050ce49f3220f02f54f440f0b33d5770c427605a34dbe75d045537a3d58"
+      "bytes": 976,
+      "sha256": "1e91a05fe22a0c0d0d51bf0dbdeaa795788b6fd802e904b4a2d9937beae67755"
     },
     {
       "path": "SUBMISSION-v2.0.md",
-      "bytes": 2446,
-      "sha256": "34815e4aeffe618c3fb3d1ca497b72458c32fac40c2e556f10d4f3e3f464c75a"
+      "bytes": 2681,
+      "sha256": "cb096cf664aa7c88f822f96d6495cb6609c7a3995d70c4aa6320963d85737222"
     },
     {
       "path": "tests/browser-v2.cjs",
@@ -332,6 +357,11 @@
       "path": "tests/numerical.cjs",
       "bytes": 8113,
       "sha256": "cdb45257a142a1c1f3eec7c91f94d22d175b0b2cfb187b259b06143c71c3b992"
+    },
+    {
+      "path": "tests/online-v2.cjs",
+      "bytes": 2477,
+      "sha256": "6a603ab9532384f1357ce88ca7ba29fa3e16d800ba0d97a2728a88009fdec297"
     },
     {
       "path": "tests/package-review.py",
@@ -373,5 +403,6 @@
       "bytes": 1242,
       "sha256": "fa3d91268cbbdf054c5e975032b0cdd78f1c871f8dba9c7a31a4af5e8def952a"
     }
-  ]
+  ],
+  "publicationCommit": "fc2928044e12ea39d8dab5fc4a96f34710967540"
 }
